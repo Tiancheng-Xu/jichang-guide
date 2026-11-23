@@ -1,5 +1,5 @@
 {
-  "calculated_on": "2026-10-28",
+  "calculated_on": "2026-11-23",
   "source_dataset": "services.json",
   "prices_officially_verified": false,
   "budget_boundaries_inclusive": true,
@@ -11,15 +11,54 @@
       "budget_selections": [
         {
           "budget_cny": 10,
-          "selected": null
+          "selected": {
+            "billing": "月付",
+            "price_cny": "7.00",
+            "quota_gb_for_unit_price": 2048,
+            "quota_display": "2,048 GB／月",
+            "nominal_cny_per_gb": "0.0034",
+            "notes": "每月重置；付款覆盖1个月，合计2,048 GB不能一次用完；仅限本人使用，需自行配置。节点倍率未注明。",
+            "source_url": "https://xn--1-q07a56pdss.com/#/plan",
+            "observed_on": "2026-11-23",
+            "currency": "CNY",
+            "payment_months": 1,
+            "monthly_quota_gb": 2048,
+            "verification": "official_package_page_not_checkout"
+          }
         },
         {
           "budget_cny": 20,
-          "selected": null
+          "selected": {
+            "billing": "月付",
+            "price_cny": "7.00",
+            "quota_gb_for_unit_price": 2048,
+            "quota_display": "2,048 GB／月",
+            "nominal_cny_per_gb": "0.0034",
+            "notes": "每月重置；付款覆盖1个月，合计2,048 GB不能一次用完；仅限本人使用，需自行配置。节点倍率未注明。",
+            "source_url": "https://xn--1-q07a56pdss.com/#/plan",
+            "observed_on": "2026-11-23",
+            "currency": "CNY",
+            "payment_months": 1,
+            "monthly_quota_gb": 2048,
+            "verification": "official_package_page_not_checkout"
+          }
         },
         {
           "budget_cny": 50,
-          "selected": null
+          "selected": {
+            "billing": "月付",
+            "price_cny": "7.00",
+            "quota_gb_for_unit_price": 2048,
+            "quota_display": "2,048 GB／月",
+            "nominal_cny_per_gb": "0.0034",
+            "notes": "每月重置；付款覆盖1个月，合计2,048 GB不能一次用完；仅限本人使用，需自行配置。节点倍率未注明。",
+            "source_url": "https://xn--1-q07a56pdss.com/#/plan",
+            "observed_on": "2026-11-23",
+            "currency": "CNY",
+            "payment_months": 1,
+            "monthly_quota_gb": 2048,
+            "verification": "official_package_page_not_checkout"
+          }
         }
       ]
     },

@@ -6,7 +6,7 @@
 
 ## 数据与构建
 
-- 主数据：[services.json](../data/services.json)，包含8家服务入口、53档参考报价及来源状态。
+- 主数据：[services.json](../data/services.json)，包含8家服务入口、56档参考报价及来源状态。
 - 预算比较：[comparisons.json](../data/comparisons.json)，包含预算筛选结果与费用分界。
 - 指南正文：[beginner-guide.html](../web/beginner-guide.html)，生成 `/guide/`；内容日期与报价核验日期分别维护。
 - 构建脚本：[build_site.py](../scripts/build_site.py)。

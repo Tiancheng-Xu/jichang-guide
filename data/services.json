@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "content_updated": "2026-10-28",
+  "content_updated": "2026-11-23",
   "publisher": "Tiancheng-Xu",
   "independent_performance_tested": false,
   "services": [
@@ -8,12 +8,59 @@
       "id": "yiyuan",
       "name": "一元机场",
       "source": "publisher_provided",
-      "read_observation": "web_reader_http_403",
-      "pricing": null,
-      "pricing_status": "not_verified",
+      "read_observation": "authenticated_package_page_observed_2026_11_23",
+      "pricing": [
+        {
+          "billing": "年付",
+          "price_cny": "12.00",
+          "quota_gb_for_unit_price": 1200,
+          "quota_display": "100 GB／月",
+          "nominal_cny_per_gb": "0.0100",
+          "notes": "每月重置；付款覆盖12个月，合计1,200 GB不能一次用完；仅限本人使用，需自行配置。节点倍率未注明。",
+          "source_url": "https://xn--1-q07a56pdss.com/#/plan",
+          "observed_on": "2026-11-23",
+          "currency": "CNY",
+          "payment_months": 12,
+          "monthly_quota_gb": 100,
+          "verification": "official_package_page_not_checkout"
+        },
+        {
+          "billing": "季付",
+          "price_cny": "15.00",
+          "quota_gb_for_unit_price": 3072,
+          "quota_display": "1,024 GB／月",
+          "nominal_cny_per_gb": "0.0049",
+          "notes": "每月重置；付款覆盖3个月，合计3,072 GB不能一次用完；仅限本人使用，需自行配置。节点倍率未注明。",
+          "source_url": "https://xn--1-q07a56pdss.com/#/plan",
+          "observed_on": "2026-11-23",
+          "currency": "CNY",
+          "payment_months": 3,
+          "monthly_quota_gb": 1024,
+          "verification": "official_package_page_not_checkout"
+        },
+        {
+          "billing": "月付",
+          "price_cny": "7.00",
+          "quota_gb_for_unit_price": 2048,
+          "quota_display": "2,048 GB／月",
+          "nominal_cny_per_gb": "0.0034",
+          "notes": "每月重置；付款覆盖1个月，合计2,048 GB不能一次用完；仅限本人使用，需自行配置。节点倍率未注明。",
+          "source_url": "https://xn--1-q07a56pdss.com/#/plan",
+          "observed_on": "2026-11-23",
+          "currency": "CNY",
+          "payment_months": 1,
+          "monthly_quota_gb": 2048,
+          "verification": "official_package_page_not_checkout"
+        }
+      ],
+      "pricing_status": "official_package_page_observed_not_checkout",
       "url": "https://xn--1-q07a56pdss.com/#/register?code=YgXNrJbg",
-      "features": [],
-      "feature_status": "not_verified"
+      "features": [
+        "官方套餐页要求仅限本人使用、需自行配置；未做速度或质量测试。"
+      ],
+      "feature_status": "official_terms_observed_not_performance_tested",
+      "pricing_verified_on": "2026-11-23",
+      "pricing_source_url": "https://xn--1-q07a56pdss.com/#/plan"
     },
     {
       "id": "niubi",

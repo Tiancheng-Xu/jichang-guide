@@ -38,7 +38,7 @@ for s in data['services']:
  # HTML escapes query separators; parser recovers the exact original href.
  assert s['url'] in pages['index.html'].links,s['name']
  assert s['name'] in source
-assert len(list(csv.DictReader((SITE/'data/plans.csv').open())))==53
+assert len(list(csv.DictReader((SITE/'data/plans.csv').open())))==sum(len(s['pricing'] or []) for s in data['services'])
 assert json.loads((SITE/'data/services.json').read_text())==data
 sitemap_urls={node.find('{http://www.sitemaps.org/schemas/sitemap/0.9}loc').text for node in ET.fromstring((SITE/'sitemap.xml').read_text())}
 expected_urls={doc.canonical[0] for name,doc in pages.items() if name!='404.html'}
@@ -48,4 +48,4 @@ for p in SITE.rglob('*'):
   s=p.read_text();assert not re.search(r'\b[0-9]{5,12}@qq\.com\b',s),p
   assert not any(x in s for x in ['\u9080\u8bf7','\u5f15\u6d41','\u63a8\u5e7f']),p
 assert all(s['type'] in ['application/json','application/ld+json','module'] for s in pages['index.html'].scripts)
-print(f'PASS: {len(pages)} HTML pages, canonical/description/JSON-LD, local routes, 8 exact outbound URLs, 53 CSV plans, sitemap and privacy checks.')
+print(f'PASS: {len(pages)} HTML pages, canonical/description/JSON-LD, local routes, 8 exact outbound URLs, 56 CSV plans, sitemap and privacy checks.')
