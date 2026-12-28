@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "content_updated": "2026-11-23",
+  "content_updated": "2026-12-28",
   "publisher": "Tiancheng-Xu",
   "independent_performance_tested": false,
   "services": [
@@ -66,7 +66,7 @@
       "id": "niubi",
       "name": "牛逼机场",
       "source": "publisher_provided",
-      "read_observation": "web_reader_loading_text_only",
+      "read_observation": "authenticated_package_page_observed_2026_12_28",
       "pricing": [
         {
           "billing": "按量",
@@ -74,7 +74,12 @@
           "quota_gb_for_unit_price": 200,
           "quota_display": "200 GB",
           "nominal_cny_per_gb": "0.0695",
-          "notes": ""
+          "notes": "",
+          "source_url": "https://666.66jc.top/#/dashboard/store",
+          "observed_on": "2026-12-28",
+          "currency": "CNY",
+          "verification": "official_package_page_not_checkout",
+          "validity": "用完为止"
         },
         {
           "billing": "按量",
@@ -82,7 +87,12 @@
           "quota_gb_for_unit_price": 2000,
           "quota_display": "2,000 GB",
           "nominal_cny_per_gb": "0.0180",
-          "notes": ""
+          "notes": "",
+          "source_url": "https://666.66jc.top/#/dashboard/store",
+          "observed_on": "2026-12-28",
+          "currency": "CNY",
+          "verification": "official_package_page_not_checkout",
+          "validity": "用完为止"
         },
         {
           "billing": "按量",
@@ -90,7 +100,12 @@
           "quota_gb_for_unit_price": 6000,
           "quota_display": "6,000 GB",
           "nominal_cny_per_gb": "0.0127",
-          "notes": ""
+          "notes": "",
+          "source_url": "https://666.66jc.top/#/dashboard/store",
+          "observed_on": "2026-12-28",
+          "currency": "CNY",
+          "verification": "official_package_page_not_checkout",
+          "validity": "用完为止"
         },
         {
           "billing": "月付",
@@ -98,7 +113,13 @@
           "quota_gb_for_unit_price": 1000,
           "quota_display": "1,000 GB／月",
           "nominal_cny_per_gb": "0.0074",
-          "notes": ""
+          "notes": "",
+          "source_url": "https://666.66jc.top/#/dashboard/store",
+          "observed_on": "2026-12-28",
+          "currency": "CNY",
+          "verification": "official_package_page_not_checkout",
+          "payment_months": 1,
+          "monthly_quota_gb": 1000
         },
         {
           "billing": "月付",
@@ -106,7 +127,13 @@
           "quota_gb_for_unit_price": 3000,
           "quota_display": "3,000 GB／月",
           "nominal_cny_per_gb": "0.0050",
-          "notes": ""
+          "notes": "",
+          "source_url": "https://666.66jc.top/#/dashboard/store",
+          "observed_on": "2026-12-28",
+          "currency": "CNY",
+          "verification": "official_package_page_not_checkout",
+          "payment_months": 1,
+          "monthly_quota_gb": 3000
         },
         {
           "billing": "年付",
@@ -114,22 +141,30 @@
           "quota_gb_for_unit_price": 2400,
           "quota_display": "200 GB／月",
           "nominal_cny_per_gb": "0.0104",
-          "notes": "按 12 个月合计 2,400 GB；不是一次性流量池"
+          "notes": "按 12 个月合计 2,400 GB；不是一次性流量池",
+          "source_url": "https://666.66jc.top/#/dashboard/store",
+          "observed_on": "2026-12-28",
+          "currency": "CNY",
+          "verification": "official_package_page_not_checkout",
+          "payment_months": 12,
+          "monthly_quota_gb": 200
         }
       ],
-      "pricing_status": "third_party_reference_not_officially_verified",
+      "pricing_status": "official_package_page_observed_not_checkout",
       "url": "https://666.66jc.top/#/login?code=dJVAvOZT",
       "features": [
         "参考文列有中转线路、通用订阅及专用客户端。",
         "同时列出按量、月付和年付套餐；部分下载节点标注 0.1× 扣量。"
       ],
-      "feature_status": "third_party_claim_not_independently_verified"
+      "feature_status": "third_party_claim_not_independently_verified",
+      "pricing_verified_on": "2026-12-28",
+      "pricing_source_url": "https://666.66jc.top/#/dashboard/store"
     },
     {
       "id": "mojie",
       "name": "魔戒机场",
       "source": "publisher_provided",
-      "read_observation": "login_page_observed_operator_identity_not_verified",
+      "read_observation": "authenticated_package_page_observed_2026_12_28",
       "pricing": [
         {
           "billing": "按量",
@@ -137,7 +172,12 @@
           "quota_gb_for_unit_price": 1,
           "quota_display": "1 GB",
           "nominal_cny_per_gb": "1.0000",
-          "notes": "参考文注明体验包不可续费"
+          "notes": "官方页标明无到期时间、流量用完为止；节点倍率未明确。1GB体验包不可续费。",
+          "source_url": "https://mojie.co/shop",
+          "observed_on": "2026-12-28",
+          "currency": "CNY",
+          "verification": "official_package_page_not_checkout",
+          "validity": "无到期时间，用完为止"
         },
         {
           "billing": "按量",
@@ -145,7 +185,12 @@
           "quota_gb_for_unit_price": 130,
           "quota_display": "130 GB",
           "nominal_cny_per_gb": "0.1531",
-          "notes": ""
+          "notes": "官方页标明无到期时间、流量用完为止；节点倍率未明确。",
+          "source_url": "https://mojie.co/shop",
+          "observed_on": "2026-12-28",
+          "currency": "CNY",
+          "verification": "official_package_page_not_checkout",
+          "validity": "无到期时间，用完为止"
         },
         {
           "billing": "按量",
@@ -153,7 +198,12 @@
           "quota_gb_for_unit_price": 210,
           "quota_display": "210 GB",
           "nominal_cny_per_gb": "0.1424",
-          "notes": ""
+          "notes": "官方页标明无到期时间、流量用完为止；节点倍率未明确。",
+          "source_url": "https://mojie.co/shop",
+          "observed_on": "2026-12-28",
+          "currency": "CNY",
+          "verification": "official_package_page_not_checkout",
+          "validity": "无到期时间，用完为止"
         },
         {
           "billing": "按量",
@@ -161,7 +211,12 @@
           "quota_gb_for_unit_price": 420,
           "quota_display": "420 GB",
           "nominal_cny_per_gb": "0.1238",
-          "notes": ""
+          "notes": "官方页标明无到期时间、流量用完为止；节点倍率未明确。",
+          "source_url": "https://mojie.co/shop",
+          "observed_on": "2026-12-28",
+          "currency": "CNY",
+          "verification": "official_package_page_not_checkout",
+          "validity": "无到期时间，用完为止"
         },
         {
           "billing": "按量",
@@ -169,7 +224,12 @@
           "quota_gb_for_unit_price": 750,
           "quota_display": "750 GB",
           "nominal_cny_per_gb": "0.1133",
-          "notes": ""
+          "notes": "官方页标明无到期时间、流量用完为止；节点倍率未明确。",
+          "source_url": "https://mojie.co/shop",
+          "observed_on": "2026-12-28",
+          "currency": "CNY",
+          "verification": "official_package_page_not_checkout",
+          "validity": "无到期时间，用完为止"
         },
         {
           "billing": "按量",
@@ -177,7 +237,12 @@
           "quota_gb_for_unit_price": 1660,
           "quota_display": "1,660 GB",
           "nominal_cny_per_gb": "0.1078",
-          "notes": ""
+          "notes": "官方页标明无到期时间、流量用完为止；节点倍率未明确。",
+          "source_url": "https://mojie.co/shop",
+          "observed_on": "2026-12-28",
+          "currency": "CNY",
+          "verification": "official_package_page_not_checkout",
+          "validity": "无到期时间，用完为止"
         },
         {
           "billing": "按量",
@@ -185,7 +250,12 @@
           "quota_gb_for_unit_price": 3600,
           "quota_display": "3,600 GB",
           "nominal_cny_per_gb": "0.0917",
-          "notes": ""
+          "notes": "官方页标明无到期时间、流量用完为止；节点倍率未明确。",
+          "source_url": "https://mojie.co/shop",
+          "observed_on": "2026-12-28",
+          "currency": "CNY",
+          "verification": "official_package_page_not_checkout",
+          "validity": "无到期时间，用完为止"
         },
         {
           "billing": "按量",
@@ -193,24 +263,36 @@
           "quota_gb_for_unit_price": 5500,
           "quota_display": "5,500 GB",
           "nominal_cny_per_gb": "0.0909",
-          "notes": ""
+          "notes": "官方页标明无到期时间、流量用完为止；节点倍率未明确。",
+          "source_url": "https://mojie.co/shop",
+          "observed_on": "2026-12-28",
+          "currency": "CNY",
+          "verification": "official_package_page_not_checkout",
+          "validity": "无到期时间，用完为止"
         },
         {
           "billing": "按量",
           "price_cny": "888",
-          "quota_gb_for_unit_price": 10000,
-          "quota_display": "10,000 GB",
-          "nominal_cny_per_gb": "0.0888",
-          "notes": "按 1 TB＝1,000 GB 换算"
+          "quota_gb_for_unit_price": 10240,
+          "quota_display": "10,240 GB",
+          "nominal_cny_per_gb": "0.0867",
+          "notes": "官方页标明无到期时间、流量用完为止；节点倍率未明确。10T以官方正文明确的10,240GB为准。",
+          "source_url": "https://mojie.co/shop",
+          "observed_on": "2026-12-28",
+          "currency": "CNY",
+          "verification": "official_package_page_not_checkout",
+          "validity": "无到期时间，用完为止"
         }
       ],
-      "pricing_status": "third_party_reference_not_officially_verified",
+      "pricing_status": "official_package_page_observed_not_checkout",
       "url": "https://mojie.co/register?aff=k0qWkTmz",
       "features": [
-        "参考文列为按量计费，额度用完再补充，并标注不按月重置。",
-        "参考文标注不限制设备数量；提供 1 GB 小额体验包。"
+        "官方套餐页标明按量计费、无到期时间，流量用完为止。",
+        "提供1GB体验包，官方页标明不可续费；未测试速度或节点可用性。"
       ],
-      "feature_status": "third_party_claim_not_independently_verified"
+      "feature_status": "official_billing_terms_observed_not_performance_tested",
+      "pricing_verified_on": "2026-12-28",
+      "pricing_source_url": "https://mojie.co/shop"
     },
     {
       "id": "bajie",
@@ -615,6 +697,7 @@
     "rounding": "4 decimal places, ROUND_HALF_UP",
     "tb_to_gb_assumption": 1000,
     "periodic_plans": "Assumes all stated periodic allowances consumed; annual monthly quotas multiplied by 12. No rollover assumed.",
-    "node_multipliers": "Nominal unit price excludes multipliers; selected-node calculations are labeled separately."
+    "node_multipliers": "Nominal unit price excludes multipliers; selected-node calculations are labeled separately.",
+    "tb_to_gb_assumption_note": "Use explicit official GB when available; mojie 10T is explicitly 10240GB. Otherwise retain the stated 1000GB/TB reference assumption."
   }
 }

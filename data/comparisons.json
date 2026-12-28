@@ -1,5 +1,5 @@
 {
-  "calculated_on": "2026-11-23",
+  "calculated_on": "2026-12-28",
   "source_dataset": "services.json",
   "prices_officially_verified": false,
   "budget_boundaries_inclusive": true,
@@ -74,7 +74,13 @@
             "quota_gb_for_unit_price": 1000,
             "quota_display": "1,000 GB／月",
             "nominal_cny_per_gb": "0.0074",
-            "notes": ""
+            "notes": "",
+            "source_url": "https://666.66jc.top/#/dashboard/store",
+            "observed_on": "2026-12-28",
+            "currency": "CNY",
+            "verification": "official_package_page_not_checkout",
+            "payment_months": 1,
+            "monthly_quota_gb": 1000
           }
         },
         {
@@ -85,7 +91,13 @@
             "quota_gb_for_unit_price": 3000,
             "quota_display": "3,000 GB／月",
             "nominal_cny_per_gb": "0.0050",
-            "notes": ""
+            "notes": "",
+            "source_url": "https://666.66jc.top/#/dashboard/store",
+            "observed_on": "2026-12-28",
+            "currency": "CNY",
+            "verification": "official_package_page_not_checkout",
+            "payment_months": 1,
+            "monthly_quota_gb": 3000
           }
         },
         {
@@ -96,7 +108,13 @@
             "quota_gb_for_unit_price": 3000,
             "quota_display": "3,000 GB／月",
             "nominal_cny_per_gb": "0.0050",
-            "notes": ""
+            "notes": "",
+            "source_url": "https://666.66jc.top/#/dashboard/store",
+            "observed_on": "2026-12-28",
+            "currency": "CNY",
+            "verification": "official_package_page_not_checkout",
+            "payment_months": 1,
+            "monthly_quota_gb": 3000
           }
         }
       ]
@@ -313,7 +331,12 @@
             "quota_gb_for_unit_price": 200,
             "quota_display": "200 GB",
             "nominal_cny_per_gb": "0.0695",
-            "notes": ""
+            "notes": "",
+            "source_url": "https://666.66jc.top/#/dashboard/store",
+            "observed_on": "2026-12-28",
+            "currency": "CNY",
+            "verification": "official_package_page_not_checkout",
+            "validity": "用完为止"
           }
         },
         {
@@ -324,7 +347,12 @@
             "quota_gb_for_unit_price": 2000,
             "quota_display": "2,000 GB",
             "nominal_cny_per_gb": "0.0180",
-            "notes": ""
+            "notes": "",
+            "source_url": "https://666.66jc.top/#/dashboard/store",
+            "observed_on": "2026-12-28",
+            "currency": "CNY",
+            "verification": "official_package_page_not_checkout",
+            "validity": "用完为止"
           }
         }
       ]
@@ -341,7 +369,12 @@
             "quota_gb_for_unit_price": 1,
             "quota_display": "1 GB",
             "nominal_cny_per_gb": "1.0000",
-            "notes": "参考文注明体验包不可续费"
+            "notes": "官方页标明无到期时间、流量用完为止；节点倍率未明确。1GB体验包不可续费。",
+            "source_url": "https://mojie.co/shop",
+            "observed_on": "2026-12-28",
+            "currency": "CNY",
+            "verification": "official_package_page_not_checkout",
+            "validity": "无到期时间，用完为止"
           }
         },
         {
@@ -352,7 +385,12 @@
             "quota_gb_for_unit_price": 130,
             "quota_display": "130 GB",
             "nominal_cny_per_gb": "0.1531",
-            "notes": ""
+            "notes": "官方页标明无到期时间、流量用完为止；节点倍率未明确。",
+            "source_url": "https://mojie.co/shop",
+            "observed_on": "2026-12-28",
+            "currency": "CNY",
+            "verification": "official_package_page_not_checkout",
+            "validity": "无到期时间，用完为止"
           }
         },
         {
@@ -363,7 +401,12 @@
             "quota_gb_for_unit_price": 210,
             "quota_display": "210 GB",
             "nominal_cny_per_gb": "0.1424",
-            "notes": ""
+            "notes": "官方页标明无到期时间、流量用完为止；节点倍率未明确。",
+            "source_url": "https://mojie.co/shop",
+            "observed_on": "2026-12-28",
+            "currency": "CNY",
+            "verification": "official_package_page_not_checkout",
+            "validity": "无到期时间，用完为止"
           }
         }
       ]
